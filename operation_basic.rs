@@ -31,8 +31,9 @@ fn main () {
 }
 
 // Delete the comment on this section and type comment on the main function above to see this result
-//Compound assignment
-/*fn main () {
+// Compound assignment
+/*
+fn main () {
     let mut balance = 1000;
     let topup = 500;
     let transaction = 200;
