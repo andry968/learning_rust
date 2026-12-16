@@ -1,4 +1,5 @@
 fn main() {
+    println!("BASIC");
     let c: char = 'a';
     let emoji: char = '👻';
     let no: i32 = 10;
@@ -17,6 +18,7 @@ fn main() {
     );
 
     // Array
+    println!("ARRAY");
     let random: [i32; 3] = [20, 40, 80];
     println!("First num: {} \nSecond num: {}\n", random[0], random[1]);
 
@@ -25,6 +27,7 @@ fn main() {
     // Cant do different data type in one line of array
 
     // Tuple
+    println!("TUPLE");
     let pass: (&str, i32, bool) = ("Ipan", 238751, true);
 
     println!(
@@ -36,4 +39,10 @@ fn main() {
     println!("Password: {}", pass.1);
     println!("Validate: {}", pass.2);
     */
+
+    // Casting
+    println!("CASTING");
+    let float: f64 = 32.7;
+    let int: i32 = float as i32;
+    println!("Float: {} \nInteger: {}", float, int);
 }
